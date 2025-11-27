@@ -316,7 +316,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Changelog
 
-### v0.0.1 (Initial Release)
+### v.0.0.1 (Initial Release)
 - Core aliases for AWS Vault commands
 - Prompt integration showing current AWS profile
 - Status command showing active session details
